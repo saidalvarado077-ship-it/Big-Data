@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VITALIQ | Hidratación Inteligente</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        /* Variables de Estilo */
+        :root {
+            --primary: #00d2ff;
+            --secondary: #0062ff;
+            --dark: #0f172a;
+            --light: #f8fafc;
+            --accent: #fbbf24;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+        /* Header & Nav */
+        header {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            padding: 1rem 5%;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--secondary);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        nav a:hover { color: var(--primary); }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com/photo-1552674605-db6ffd4facb5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+        }
+
+        .hero-content h1 {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+        }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .btn {
+            background: var(--primary);
+            color: white;
+            padding: 15px 35px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: 0.3s;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0,210,255,0.4);
+        }
+
+        /* Features Section */
+        .features {
+            padding: 80px 10%;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            text-align: center;
+        }
+
+        .feature-card {
+            padding: 40px;
+            background: white;
+            border-radius: 20px;
+            transition: 0.3s;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .feature-card:hover { transform: translateY(-10px); }
+
+        .feature-card i {
+            font-size: 3rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        /* Product Section */
+        .product-highlight {
+            padding: 80px 10%;
+            background: #fff;
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 50px;
+        }
+
+        .product-img {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .product-img img {
+            width: 100%;
+            border-radius: 20px;
+        }
+
+        .product-info {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .product-info h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 50px 10%;
+            text-align: center;
+        }
+
+        @media (max-width: 768px) {
+            .hero-content h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">VitaliQ</div>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#beneficios">Beneficios</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <h1>Energía que fluye</h1>
+            <p>Recupera electrolitos esenciales y mantén tu rendimiento al máximo con la fórmula avanzada de VitaliQ. Creada por deportistas para deportistas.</p>
+            <a href="#" class="btn">ORDENAR AHORA</a>
+        </div>
+    </section>
+
+    <section class="features" id="beneficios">
+        <div class="feature-card">
+            <i class="fas fa-bolt"></i>
+            <h3>Energía Instantánea</h3>
+            <p>Carbohidratos de absorción rápida para un boost de energía inmediato durante el entrenamiento.</p>
+        </div>
+        <div class="feature-card">
+            <i class="fas fa-tint"></i>
+            <h3>Electrolitos Pro</h3>
+            <p>Sodio, Potasio y Magnesio balanceados para prevenir calambres y fatiga muscular.</p>
+        </div>
+        <div class="feature-card">
+            <i class="fas fa-leaf"></i>
+            <h3>100% Natural</h3>
+            <p>Sin colorantes artificiales ni exceso de azúcar. Sabor natural a frutas reales.</p>
+        </div>
+    </section>
+
+    <section class="product-highlight">
+        <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1622467820347-19430f697028?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Bebida VitaliQ">
+        </div>
+        <div class="product-info">
+            <h2>Lleva tu hidratación al siguiente nivel</h2>
+            <p>A diferencia de las bebidas azucaradas convencionales, VitaliQ utiliza una mezcla de absorción osmótica que hidrata tus células un 30% más rápido.</p>
+            <br>
+            <ul style="list-style: none;">
+                <li><i class="fas fa-check-circle" style="color: var(--primary);"></i> Cero Gluten</li>
+                <li><i class="fas fa-check-circle" style="color: var(--primary);"></i> Amigable con dieta Keto</li>
+                <li><i class="fas fa-check-circle" style="color: var(--primary);"></i> Envase 100% Reciclable</li>
+            </ul>
+            <br>
+            <a href="#" class="btn">VER CATÁLOGO</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 VitaliQ Labs. Todos los derechos reservados.</p>
+        <div style="margin-top: 20px;">
+            <i class="fab fa-instagram" style="margin: 0 10px; font-size: 1.5rem; cursor: pointer;"></i>
+            <i class="fab fa-twitter" style="margin: 0 10px; font-size: 1.5rem; cursor: pointer;"></i>
+            <i class="fab fa-facebook" style="margin: 0 10px; font-size: 1.5rem; cursor: pointer;"></i>
+        </div>
+    </footer>
+
+</body>
+</html>
